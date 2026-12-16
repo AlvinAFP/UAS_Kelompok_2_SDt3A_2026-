@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 st.set_page_config(page_title="SpecMetric - Evaluasi Laptop", layout="wide")
 
 # 1. Load Data Default atau Upload CSV
-st.title("💻 SpecMetric: Evaluasi Performa & Value Perangkat")
+st.title("KentangTech : Evaluasi Performa & Value Perangkat")
 st.markdown("Analisis komparasi spesifikasi, skor performa, dan efisiensi harga laptop.")
 
 @st.cache_data
